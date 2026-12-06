@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: vice
+      POSTGRES_PASSWORD: vice_dev_password
+      POSTGRES_DB: vice_school
+    ports:
+      - "5432:5432"
+    volumes:
+      - vice_pg:/var/lib/postgresql/data
+volumes:
+  vice_pg:

@@ -1,0 +1,10 @@
+node_modules
+dist
+.next
+.expo
+.env
+.env.local
+*.log
+coverage
+apps/mobile/ios
+apps/mobile/android
